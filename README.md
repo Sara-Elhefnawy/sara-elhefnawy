@@ -20,7 +20,7 @@
 * ⚡ **Seeking**: Entry-Level position as a .NET Backend / Full Stack Developer
 * 🧠 **Currently Building**: REST APIs with ASP.NET Core, clean architecture, CQRS/MediatR, and integration/load testing
 * 🎯 **Recent Achievement**: Completed 220+ hours of practical backend training at Homains, plus the Route Frontend diploma with an E-Commerce graduation project - [View Project](https://sarah-angular-ecommerce.netlify.app/)
-* ✉️ **Contact**: [sarahelhefnawy0@gmail.com](mailto:sarahelhefnawy0@gmail.com)
+* ✉️ **Contact**: [saraelhefnawy000@gmail.com](mailto:saraelhefnawy000@gmail.com)
 * 🌍 **Location**: Based in Egypt
 
 
